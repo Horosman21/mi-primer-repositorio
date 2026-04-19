@@ -1,0 +1,1 @@
+Mis expectativas son claras: mejorar mis habilidades técnicas a través de la programación y el uso constante de herramientas como Git, GitHub y GitKraken, así como también de Python y las librerías que veamos durante el año. El objetivo es reforzar mis capacidades para acceder a mejores oportunidades al momento de insertarme en el mercado laboral.
